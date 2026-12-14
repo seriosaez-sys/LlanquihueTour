@@ -17,8 +17,3 @@ En esta entrega amplié el sistema para gestionar guías turísticos, vehículos
   - `MenuGUI`: interfaz con `JOptionPane` para ingresar nuevas entidades y ver el resumen.
   - `Main`: clase principal que inicia el programa.
 
-## Ejecución
-
-1. Clonar o descargar el repositorio y abrir la carpeta del proyecto en IntelliJ IDEA.
-2. Buscar el archivo `src/ui/Main.java`.
-3. Ejecutar el método `main` para ver los datos iniciales en consola y abrir el menú gráfico.
